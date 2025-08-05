@@ -1,0 +1,102 @@
+/* Global styles and variables */
+:root {
+    --gradient-start: #ff6b6b;
+    --gradient-end: #4ecdc4;
+}
+
+/* Base styles */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Comic Sans MS", cursive;
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Title animation */
+.title {
+    color: #333;
+    margin-bottom: 2rem;
+}
+
+.bounce {
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Cat button styles */
+.cat-button {
+    font-size: 4rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s;
+    padding: 1rem;
+}
+
+.cat-button:hover {
+    transform: scale(1.1);
+}
+
+.shake {
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+}
+
+/* Rainbow effect for easter egg */
+.rainbow {
+    animation: rainbow 2s linear infinite;
+}
+
+@keyframes rainbow {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+}
+
+/* Counter and warning styles */
+.counter {
+    margin: 1rem 0;
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.warning {
+    color: #ff4757;
+    font-weight: bold;
+    margin: 1rem 0;
+    min-height: 24px;
+}
+
+/* Reset button */
+.reset-button {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.reset-button:hover {
+    background: #ff4757;
+}
